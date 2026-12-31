@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Finance & Strategy Analyst Rotational Program",
+    "text": "Leverage your financial background to build financial analysis to drive insights and recommendations to business partners. Experience with Anaplan, SQL, Python or a willingness to learn. Strong knowledge of GSuite tools and/or MS-Office products and experience working with/analyzing large data sets. Experience in data visualization and dashboarding such as PowerBi or Tableau.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8325189",
+    "id": "D01"
+  },
+  {
+    "title": "Staff Software Engineer, Batch Compute",
+    "text": "Operational excellence: making the platform reliable, observable and compliant, and defining user-experience metrics that show whether we're succeeding. Proficiency in Scala or Java, plus working fluency in Python. This is a Staff Engineer role - that typically means you have 10+ years of professional software engineering experience, with significant time spent building data infrastructure or distributed systems. Experience with open table formats (Apache Iceberg in particular) and the wider data lake ecosystem, such as Trino, Parquet and object storage.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8417797",
+    "id": "D02"
+  },
+  {
+    "title": "Software Engineer, Storage Integrations",
+    "text": "Design, build, and maintain integrations with banks and financial technology partners, and extend existing integrations to support new money movement capabilities. Proficiency in Java or Ruby, or equivalent backend programming experience, including writing maintainable code and automated unit and integration tests. Experience building data-processing pipelines with Python, using technologies such as Apache Spark, Amazon S3, or Apache Iceberg.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8231178",
+    "id": "D03"
+  },
+  {
+    "title": "Staff Data Scientist, MaaS Risk",
+    "text": "Lead cross-functional projects with Product, Engineering, Security and Risk partners, turning ambiguous fraud problems into clear technical plans, product decisions, and measurable outcomes. Experience applying data science or machine learning to fraud detection, risk decision-making, or closely related adversarial problems. Proficiency in SQL and a programming language such as Python or R. Raise standards for evaluation, reproducibility, and monitoring, and mentor data scientists in technical judgment, product thinking, and execution.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8443759",
+    "id": "D04"
+  },
+  {
+    "title": "Master's Machine Learning Engineer, Intern",
+    "text": "Develop and deploy large-scale machine learning systems that drive significant business value across various domains. Practical experience with programming and machine learning, evidenced by projects, classwork, or research. Familiarity with languages such as Python, Scala, Spark and libraries such as Pandas, NumPy, and Scikit-learn. Engage in the end-to-end process of designing, training, improving, and launching machine learning models.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8333122",
+    "id": "D05"
+  },
+  {
+    "title": "Technical Operations Engineer",
+    "text": "Become a domain expert in Connect and Risk and Compliance areas of Connect. Scripting and automation skills including Ruby and Python. Conduct data analysis to understand the impact of risk and compliance interventions on the users and surface future product opportunities. Using SQL and relational databases including PostgreSQL or MySQL for operational tasks.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8325807",
+    "id": "D06"
+  },
+  {
+    "title": "Accounting Analyst",
+    "text": "Partner closely with our product, go-to-market, and finance partners to thoroughly understand new products, features, and contracts. Partner closely with our product, go-to-market, and finance partners to thoroughly understand new products, features, and contracts. Experience with Analytical Tools like- Power BI, Tableau, KNIME, Python, Alteryx.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8401662",
+    "id": "D07"
+  },
+  {
+    "title": "Software Engineer, Data Orchestration",
+    "text": "Design, build, and maintain next-generation and first-generation versions of key Data Platform products, with an emphasis on usability, reliability, security, and efficiency. Has experience operating or enabling large-scale, high-availability data pipelines from design to execution and safe change management. Expertise in Spark, Flink, Airflow, Python, Java, SQL, and API design is a plus. Has experience writing production-level code in Scala, Spark, Flink, Airflow, Python, Java, and SQL.",
+    "source": "https://stripe.com/jobs/search?gh_jid=7230670",
+    "id": "D08"
+  },
+  {
+    "title": "Staff Backend Engineer, Supportability Decisions",
+    "text": "Lead the technical vision, system architecture and delivery of the canonical Supportability Decision Layer, establishing stateful, explainable decision APIs consumed across automated systems and human operations. Fluency in a modern backend language (such as Ruby, Java, Go, Python, or C++). Deep experience designing durable, scalable APIs, data models, and backend architectures capable of processing mission-critical data with high reliability. Architect decision aggregation and AI/ML orchestration pipelines, synthesizing upstream machine learning outputs, website intelligence, backsite detection, and agentic AI evaluations into unified, low-latency determinations.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8261010",
+    "id": "D09"
+  },
+  {
+    "title": "Android Engineer, Terminal - CA",
+    "text": "You'll build and enhance applications, services, and the OS that run on the physical Terminal devices. Experience working with at least one of the following- Kotlin, Java, Swift, Objective-C, Go, or Python. You'll also build the frameworks for other engineers, both internal and external to Stripe, to develop on our custom platform with ease.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8274893",
+    "id": "D10"
+  },
+  {
+    "title": "Partner Solutions Engineer, Ecosystem",
+    "text": "Own technical planning, architecture, implementation support, testing, and launch readiness for selected partner integrations. Ability to read, write, and debug code in at least one general-purpose programming language such as JavaScript or TypeScript, Python, Ruby, Java, or Go. Use portfolio data to identify repeated blockers, improve prioritization, and guide future investment.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8227563",
+    "id": "D11"
+  },
+  {
+    "title": "Security Engineer, Privy",
+    "text": "High urgency: Shipping very small iterations, very fast, to learn very quickly. Strong software-engineering skills in Python, Go, Ruby, or a similar language. You can build maintainable tooling and contribute directly to production fixes, not only one-off scripts. A strong understanding of web, browser, infrastructure, or cloud security, with the ability to apply that understanding across a broad range of problems. Experience with AWS, GCP, or other cloud-security environments.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8306475",
+    "id": "D12"
+  },
+  {
+    "title": "Backend Engineer, Datalake",
+    "text": "Work with a wide range of systems, processes, and technologies to own and solve problems from end-to-end. Work closely with engineers, designers, and product managers to build new features and products. Uphold our high engineering standards and bring consistency to the many codebases and processes you encounter.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8318745",
+    "id": "D13"
+  },
+  {
+    "title": "Staff Full Stack Software Engineer, Link - Consumer Preference",
+    "text": "Define and drive technical strategy across Link Consumer, connecting near-term product delivery to a cohesive, durable engineering vision. Experience with Java, Ruby, and/or TypeScript. We care more about strong engineering fundamentals and the ability to learn than expertise in a particular language or framework. Champion pragmatic solutions and code patterns throughout our codebase, setting standards in React/JavaScript/CSS/GraphQL as well as Ruby APIs and LLM-powered systems.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8257354",
+    "id": "D14"
+  },
+  {
+    "title": "Staff Machine Learning Engineer, Radar",
+    "text": "Set the technical strategy and multi-quarter roadmap for lifecycle abuse ML, with product and engineering leadership: which abuse vectors to take on, in what order, and with what approach. 10+ years of experience developing, evaluating, and deploying machine learning models in a production environment. Deep expertise in machine learning, statistics, model evaluation, and experiment design, including where labels are noisy, delayed, or scarce. Experience designing and operating production ML systems at scale, including data and feature pipelines, real-time inference, deployment, and monitoring, and making architecture tradeoffs across them.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8243615",
+    "id": "D15"
+  },
+  {
+    "title": "Product Marketing, Data Products",
+    "text": "Own positioning and messaging for Stripe's data products, building a clear and differentiated point of view in a competitive market. Partner with demand generation and campaigns to design and execute programs that reach the data analytics buyer and accelerate product adoption at scale. Define program KPIs and maintain accountability to measurable business outcomes across the data products portfolio.",
+    "source": "https://stripe.com/jobs/search?gh_jid=7773461",
+    "id": "D16"
+  },
+  {
+    "title": "Integration Reliability Engineer, Payment Intelligence",
+    "text": "Find automated solutions and implement tool updates to drive operational efficiencies. Design future anomaly detection systems and tools to ensure that data flowing through our partner and internal systems is reliable and correct. Identify inefficient or unnecessary manual processes and address them through automation, code changes, partner agreements, or coordination of more complex code changes across Stripe.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8429801",
+    "id": "D17"
+  },
+  {
+    "title": "Engineering Manager, Core Infrastructure",
+    "text": "Collaborating with senior leadership to define and execute strategic initiatives for Stripe's core infrastructure. Familiarity with programming languages commonly used in infrastructure, such as Go, Ruby, or Java. Strong analytical and problem-solving skills, with a data-driven approach to decision-making.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8386610",
+    "id": "D18"
+  },
+  {
+    "title": "Full Stack Engineer, Developer & End User Experience Platform",
+    "text": "Ensure our platforms are reliable, scalable, secure, and extensible. Shape future-proof interfaces that are easy to build with. Make effective tradeoffs that consider business priorities, user experience, and a sustainable technical foundation.",
+    "source": "https://stripe.com/jobs/search?gh_jid=6567104",
+    "id": "D19"
+  },
+  {
+    "title": "Finance & Strategy Analyst",
+    "text": "Partner closely with business leaders to drive successful outcomes. Independently extract, analyze and evaluate information from various data sources through proficiency in SQL. Partner with cross functional teams, such as Data Science, to develop reporting dashboards, forecast. Excellent problem-solving skills and demonstrated ability to work independently, analyze problems and data sets to make complex investigation decisions.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8397987",
+    "id": "D20"
+  },
+  {
+    "title": "Staff Software Engineer, Terminal Developer Productivity",
+    "text": "Own release and hotfix lead time for SDKs, reader applications, and firmware: automate repeatable qualification checks and make the results easy for engineers and release owners to review. Build workflows that help engineers and AI coding agents reproduce reported issues, run relevant tests, and collect evidence that a fix works. Partner with Mobile Development Productivity to reuse shared tooling and extend it where Terminal has distinct needs.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8474306",
+    "id": "D21"
+  },
+  {
+    "title": "Engineering Manager, Adaptive Pricing",
+    "text": "Establish close feedback loops with customers and collaborate closely with partner teams. Foster a high level of technical excellence on the team, upholding high engineering standards and implementing best practices throughout your team. Supporting your team members' career growth by providing insights and development opportunities tailored to their goals.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8350430",
+    "id": "D22"
+  },
+  {
+    "title": "Backend Engineer, Link",
+    "text": "Build and design the next generation of Stripe products to meet the high-growth needs of our company and customers for years to come. Good understanding and practical knowledge in cloud-based services. Debug and solve critical production issues across services and multiple levels of the stack.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8131144",
+    "id": "D23"
+  },
+  {
+    "title": "Sales Strategy & Operations, Sales Strategy & Operations Analyst",
+    "text": "Collaborate with Sales leadership, Sales Strategy Business Partners and cross-functional stakeholders in developing go-to-market strategy, resource plan and key organizational metrics. Create and manage operational processes such as territory design, target setting and headcount strategy. Partner with Sales leadership and cross-functional teams to manage forecasting, translate business needs into actionable operational plans, and identify risks and opportunities to support strategic decision making.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8484847",
+    "id": "D24"
+  },
+  {
+    "title": "Full Stack Engineer, Web Presence and Platform",
+    "text": "Design, build, and maintain scalable, reliable, and performant services and systems. Work with a wide range of systems, processes, and technologies to own and solve technical and product problems. Build and launch new capabilities and products that bring significant value to customers.",
+    "source": "https://stripe.com/jobs/search?gh_jid=7436086",
+    "id": "D25"
+  },
+  {
+    "title": "Sales Strategy & Operations Analyst ",
+    "text": "Triage, prioritize and answer system, processes and data queries from the Product Sales team, and other cross-functional teams. Experience working with large data sets, especially in analyzing large imperfect data sets to solve problems and creating scalable reports and dashboards or ad-hoc analysis. Build reports and dashboards using SQL, Google Sheets, Google Slides, Tableau, Salesforce and other internally developed systems for key reporting needs.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8164674",
+    "id": "D26"
+  },
+  {
+    "title": "Staff Engineer, Revenue Experiences",
+    "text": "Manage the technical leadership, execution, and roadmap for Revenue Experiences Engineering. Ensure our platform solutions and user billing data are high quality, meet the needs of our internal users, and position us to meet Stripe's growth. Drive interoperability across platforms in User Billing and integrations across Stripe with product, accounting, sales, finance, and data science teams. Scrutinize billing interfaces and data models, elevating our focus on correctness and ease of use within User Billing.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8222459",
+    "id": "D27"
+  },
+  {
+    "title": "Engineering Manager, Tax Filing and Remittance",
+    "text": "Coach and develop engineers, build shared expertise, and hire strong teammates. Shape and deliver a user-driven roadmap across filing, remittance, and reporting. Guide technical decisions and uphold correctness, reliability, and operational quality as the products scale.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8383460",
+    "id": "D28"
+  },
+  {
+    "title": "Integration Engineer (Metronome) ",
+    "text": "Support customers throughout the implementation lifecycle, including requirements gathering, technical design, integration design, testing, data migration, and launch. Ability to quickly learn and communicate technical concepts to technical, go-to-market, and finance stakeholders. Interest in building and improving go-to-market playbooks, processes, and reusable assets.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8175647",
+    "id": "D29"
+  },
+  {
+    "title": "Staff Software Engineer, Transactional Databases",
+    "text": "Partner with service owners to diagnose database performance and reliability problems and translate findings into lasting platform improvements. Improve database provisioning, schema migrations, observability, and developer tooling to make the platform easier to adopt and operate. Lead the design and delivery of platform changes, with careful testing, rollout, and recovery plans.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8501360",
+    "id": "D30"
+  },
+  {
+    "title": "Engineering Manager, Collaboration Engineering ",
+    "text": "Stay deeply engaged in the technical work: review designs, weigh in on architecture, and prototype new approaches with your team. Experience with modern web and backend technologies, such as Go, Ruby, TypeScript, and React. Shape how the team operates, from engineering practices and standards for experimentation to AI-native development that helps the team prototype faster and ship with confidence.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8393107",
+    "id": "D31"
+  },
+  {
+    "title": "Monetization Operations Analyst",
+    "text": "Onboard sold custom contracts into our billing systems. Strong problem-solving skills and the ability to navigate data and people to find answers. Demonstrated professional experience using GSuite, Excel, and working with large data sets.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8247120",
+    "id": "D32"
+  },
+  {
+    "title": "Engineering Manager, Revenue Foundations",
+    "text": "Leading engineering and design processes, coaching, mentoring, and supporting your team as they build innovative solutions. Collaborating with stakeholders across product, design, infrastructure, and operations to ensure alignment on projects and objectives. Owning problems from end-to-end by managing diverse systems, processes, and technologies, while continuously seeking opportunities to optimize efficiency and user experience.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8165515",
+    "id": "D33"
+  },
+  {
+    "title": "Business Systems Engineer",
+    "text": "Design, build, launch, and operate tools that reduce manual work, improve stakeholder experiences, and help ProServ consultants and operations teams deliver more with less overhead. Hands on experience working with cloud based platforms, including data modeling, automation and architecture. Own significant engineering work in our Certinia and Salesforce environment, including workflows, data models, integrations, and custom functionality. Experience building efficient system integrations, workflow automations, or data pipelines across multiple platforms.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8468513",
+    "id": "D34"
+  },
+  {
+    "title": "Software Engineer, Intern",
+    "text": "Operate as a real member of the team you join; engage in team discussions, decisions, and the technical design process. Give and receive technical feedback through code reviews or design discussions. Collaborate with other engineers and cross-functional stakeholders to proactively seek and incorporate feedback.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8130867",
+    "id": "D35"
+  },
+  {
+    "title": "Integration Engineer, Metronome",
+    "text": "Support customers throughout the implementation lifecycle, including requirements gathering, technical design, integration design, testing, data migration, and launch. Ability to quickly learn and communicate technical concepts to technical, go-to-market, and finance stakeholders. Interest in building and improving go-to-market playbooks, processes, and reusable assets.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8338849",
+    "id": "D36"
+  },
+  {
+    "title": "Software Engineer, Revenue and Financial Automation",
+    "text": "Design the next generation of Stripe products to meet the high-growth needs of our company and customers for years to come. Ability to write high-quality code (in programming languages like Go, Java, C/C++, etc.). Deliver value through a strong collaborative, user-first approach with stakeholders and customers.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8127182",
+    "id": "D37"
+  },
+  {
+    "title": "Software Engineer, New Grad - Frontend",
+    "text": "Rigorous thinker: You appreciate that things worth doing are rarely simple. You enjoy working on problems that have never been tackled before. Adaptable problem solver: You adapt quickly and treat obstacles as opportunities. At Stripe we embrace kindness while encouraging Stripes to take measured risks and act boldly, even in the absence of consensus. Experience from either previous internships or working collaboratively on multi-person coding projects (in a university or professional setting).",
+    "source": "https://stripe.com/jobs/search?gh_jid=8130927",
+    "id": "D38"
+  },
+  {
+    "title": "Design Engineer, Design AI",
+    "text": "Build functional prototypes and front-end features that let the team test ideas with real interactions, data, and constraints. Work directly with designers to improve how interfaces feel and behave, including across loading, error, and recovery states. Make pragmatic decisions about what to build for a quick experiment and what needs to change before more people can rely on it.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8464634",
+    "id": "D39"
+  },
+  {
+    "title": "Backend Engineer, Core Technology",
+    "text": "Build a great customer experience for internal and external Stripe teams using our infrastructure. Ability to write high-quality code (in programming languages like Go, Java, C/C++ etc.). Deliver value through a strong collaborative approach with multiple customers and stakeholders across Stripe.",
+    "source": "https://stripe.com/jobs/search?gh_jid=6042172",
+    "id": "D40"
+  },
+  {
+    "title": "Analyst Relations Senior Manager",
+    "text": "Build and maintain trusted relationships with key analysts across firms such as Gartner, Forrester, IDC, and coverage-specific firms. Synthesize analyst insights into actionable recommendations for product strategy and go-to-market alignment. Demonstrated ability to drive results cross-functionally with product and marketing teams to develop clear, data-driven market-facing narratives.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8376775",
+    "id": "D41"
+  },
+  {
+    "title": "Backend/API Engineer, Money as a Service",
+    "text": "Scope, design, build, and maintain APIs, services, and large-scale systems that reliably and efficiently handle billions of money movement requests. Good understanding and practical knowledge in cloud-based services (e.g., gRPC, GraphQL, Docker and Kubernetes, cloud services such as AWS, etc.). Debug and solve critical production issues across services and multiple levels of the stack.",
+    "source": "https://stripe.com/jobs/search?gh_jid=6176758",
+    "id": "D42"
+  },
+  {
+    "title": "Staff Software Engineer, Money Movement Platform",
+    "text": "Help define and lead the technical roadmap for Money Movement. Ensure our infrastructure is safely extensible, scalable, reliable and meets SLAs for both external and internal users. Shape future proof interfaces that are easy to build against and meet the requirements of product teams.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8177513",
+    "id": "D43"
+  },
+  {
+    "title": "Software Engineer, Intern (Summer or Winter)",
+    "text": "Operate as a real member of the team you join; engage in team discussions, decisions, and the technical design process. Give and receive technical feedback through code reviews or design discussions. Collaborate with other engineers and cross-functional stakeholders to proactively seek and incorporate feedback.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8097801",
+    "id": "D44"
+  },
+  {
+    "title": "Engineering Manager, Money as a Service (MaaS)",
+    "text": "Own the business outcome alongside peers in product, go-to-market, legal, compliance, and partnerships, bring a product point of view, and push back when the plan is wrong. Build the operating system for a newly formed team: hiring, rituals, quality standards, on-call practices, and the processes that let the team move fast while keeping money movement safe and reliable. Hire great engineers, develop them, and give direct, timely feedback.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8282169",
+    "id": "D45"
+  },
+  {
+    "title": "Full Stack Engineer, Support Experience (Greater China Support)",
+    "text": "Debug and solve critical production issues across services and multiple levels of the stack. Full-stack engineering experience, with front-end proficiency; React and Ruby are our primary technologies. Good understanding and practical knowledge of cloud-based services (e.g., gRPC, GraphQL, Docker/Kubernetes, AWS, etc.).",
+    "source": "https://stripe.com/jobs/search?gh_jid=8039548",
+    "id": "D46"
+  },
+  {
+    "title": "Full Stack Engineer, Money Movement",
+    "text": "Scope and lead technical projects, laying the groundwork for our products to iteratively evolve and scale. Design, build, expand and maintain UIs their related APIs and services. Work with our partners to design and launch new features and capabilities.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8226261",
+    "id": "D47"
+  },
+  {
+    "title": "Software Engineer, Privy",
+    "text": "High urgency: Shipping very small iterations, very fast, to learn very quickly. Lead complex technical initiatives across architecture, data, and distributed systems. Experience in building data models, managing database migrations and best practices, and infrastructure configuration.",
+    "source": "https://stripe.com/jobs/search?gh_jid=7235875",
+    "id": "D48"
+  },
+  {
+    "title": "ML Engineer Manager, AI Conversation Platform",
+    "text": "Driving an ambitious vision for AI/ML that benefits our users. Experience working as a Machine Learning Engineer, Applied Scientist or equivalent Individual Contributor. Setting the technical & process direction for the team based on business goals.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8022713",
+    "id": "D49"
+  },
+  {
+    "title": "Software Engineer, Payin",
+    "text": "Architect and operate low-latency, fault-tolerant backend microservices that integrate with Indian payment methods. Proficiency in Ruby, Java, or Go, with deep experience modeling data in relational and document databases (e.g., MySQL, Mongo). You have implemented server-side APIs in languages like Ruby, Java, or Go, working with document and relational datastores (especially Mongo and MySQL). Partner with product and data teams to proactively identify, size and solve the most impactful problems for our users.",
+    "source": "https://stripe.com/jobs/search?gh_jid=8185012",
+    "id": "D50"
+  }
+]
